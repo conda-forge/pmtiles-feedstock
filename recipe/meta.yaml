@@ -1,5 +1,5 @@
 {% set name = "pmtiles" %}
-{% set version = "3.8.1" %}
+{% set version = "3.8.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pmtiles-{{ version }}.tar.gz
-  sha256: 0f594a61b37fca039f06162428781f76a4233f5beea94444702f0dc41f20f007
+  sha256: 0adce945de29ede94c551bb6498db20624759faba6cb4bfb3efbfc4dc66fdfce
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
